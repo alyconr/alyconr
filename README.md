@@ -55,11 +55,10 @@ I also work as a Software Programming Instructor, helping future developers stre
 ### 🤖 AI Engineering & Agentic Systems
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-181717?style=for-the-badge&logo=openai&logoColor=white)
+![Langraph](https://img.shields.io/badge/OpenAI-181717?style=for-the-badge&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-6366F1?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Pipecat](https://img.shields.io/badge/OpenRouter-6366F1?style=for-the-badge)
 ![LiveKit](https://img.shields.io/badge/LiveKit-0097FF?style=for-the-badge)
 ![Ultravox](https://img.shields.io/badge/Ultravox-7C3AED?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
