@@ -14,7 +14,13 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alyconr)
 ![Location](https://img.shields.io/badge/Location-Colombia-0891B2?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-🌎 **Open to international remote opportunities**
+
+
+<div align="center">
+
+<img width="100%" src="https://github.com/alyconr/alyconr/blob/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation"/>
+
+</div>
 
 </div>
 
@@ -174,14 +180,6 @@ I believe that building software is not just about writing code. It is about des
 <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alyconr&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used languages"/>
 
 <img width="65%" src="https://streak-stats.demolab.com/?user=alyconr&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
-
-</div>
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<img width="100%" src="https://github.com/alyconr/alyconr/blob/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation"/>
 
 </div>
 
