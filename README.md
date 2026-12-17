@@ -158,8 +158,8 @@ I believe that building software is not just about writing code. It is about des
 
 - 🎓 Master's Degree in Full Stack Web Development.
 - 📡 Electronics and Telecommunications Engineering background.
-- 🖥️ Over 15 years of experience in IT infrastructure and networking.
-- 👨‍🏫 Software Programming Instructor.
+- 🖥️ Over 10 years of experience in IT infrastructure and networking.
+- 👨‍🏫 7 years of experience building scalable distributed system.
 - 💻 Open-source software developer.
 - 🤖 AI application and intelligent systems development.
 
