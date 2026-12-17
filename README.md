@@ -177,6 +177,14 @@ I believe that building software is not just about writing code. It is about des
 
 </div>
 
+### 🐍 Contribution Snake
+
+<div align="center">
+
+<img width="100%" src="https://github.com/alyconr/alyconr/blob/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation"/>
+
+</div>
+
 ---
 
 ## 🤝 Let's Connect
