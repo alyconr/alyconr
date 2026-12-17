@@ -28,15 +28,17 @@
 
 ## 👨‍💻 About Me
 
-I am an AI Engineer and DevOps professional with over 10 years of experience in IT infrastructure, networking, systems administration, and technology solutions.
+I am an **AI Engineer and Senior Software Engineer** with 7+ years of experience designing and building scalable, distributed software systems, backed by over 15 years of experience in IT infrastructure, networking, telecommunications, and systems administration.
 
-My professional journey has evolved from managing enterprise infrastructure and telecommunications systems to designing software architectures, building intelligent applications, and automating cloud-native environments.
+My multidisciplinary background enables me to approach complex engineering challenges from an end-to-end perspective, covering the entire technology lifecycle — from system architecture and software development to infrastructure provisioning, deployment, observability, performance optimization, and advanced troubleshooting.
 
-Today, I focus on the intersection of Artificial Intelligence, Software Engineering, and DevOps, developing solutions that combine intelligent agents, reliable infrastructure, and scalable software architectures.
+I specialize in building intelligent, reliable, and scalable platforms, combining Artificial Intelligence, Software Architecture, Distributed Systems, Cloud Computing, and DevOps engineering practices.
 
-I am particularly interested in building production-oriented AI systems that are reliable, observable, maintainable, and governed by clear engineering standards.
+My current focus includes Agentic AI, real-time conversational AI, Retrieval-Augmented Generation (RAG), multi-tenant architectures, LLM integration, and the governance of AI-powered software development.
 
-I also work as a Software Programming Instructor, helping future developers strengthen their technical foundations and adopt modern software engineering practices.
+I am passionate about solving complex engineering problems, designing resilient architectures, and transforming business requirements into secure, maintainable, and production-ready technology solutions.
+
+As an open-source developer and Software Programming Instructor, I also contribute to the engineering community by developing tools, sharing technical knowledge, and promoting modern software engineering practices.
 
 ---
 
