@@ -22,7 +22,7 @@
 
 ## 👨‍💻 About Me
 
-I am an AI Engineer and DevOps professional with over 15 years of experience in IT infrastructure, networking, systems administration, and technology solutions.
+I am an AI Engineer and DevOps professional with over 10 years of experience in IT infrastructure, networking, systems administration, and technology solutions.
 
 My professional journey has evolved from managing enterprise infrastructure and telecommunications systems to designing software architectures, building intelligent applications, and automating cloud-native environments.
 
