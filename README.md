@@ -4,7 +4,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0369A1,100:06B6D4&height=180&section=header&text=Jeysson%20Aly%20Contreras&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35"/>
 
-# AI Engineer | DevOps & Cloud Engineer
+# AI Engineer | Software Engineer  | Devops
 
 ### Software Architecture · Agentic AI · Voice AI · AI Governance
 
